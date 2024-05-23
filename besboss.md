@@ -7,7 +7,7 @@
 ### Топология
 ![image](https://github.com/bessboss123/.github.io/assets/147850014/69bffac5-bb1f-4377-b6ba-048b48489173)
 
-### Таблица IP-адресов
+ Таблица IP-адресов
 Устройство  IPv4                 IPv6               Сеть
 ISP         192.168.106.X (DHCP) None               Internet
             172.16.10.1/30       2001:172:10::1/126 ISP-HQ
